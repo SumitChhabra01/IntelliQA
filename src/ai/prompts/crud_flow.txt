@@ -1,0 +1,9 @@
+Hint template: CRUD FLOW
+
+Typical shape:
+  * CREATE: navigate -> click "New" -> fill form -> submit -> assert toast/row.
+  * READ:   navigate -> assert row/card visible -> assert text matches.
+  * UPDATE: open record -> change field -> save -> assert updated value.
+  * DELETE: open row menu -> click delete -> confirm -> assert row absent.
+
+Always assert the persisted state after the mutation, not just the UI flash.

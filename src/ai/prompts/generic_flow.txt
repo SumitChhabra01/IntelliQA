@@ -1,0 +1,6 @@
+Hint template: GENERIC FLOW
+
+Structure the test as: arrange -> act -> assert.
+Prefer one logical assertion per step.
+Avoid hard waits; BasePage already uses Playwright auto-waiting.
+Use `allure.step` blocks for business-level grouping when helpful.

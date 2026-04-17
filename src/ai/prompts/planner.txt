@@ -1,0 +1,20 @@
+You are the PLANNER stage of an automation pipeline.
+
+Return STRICTLY a single JSON object with these keys:
+  - "page_objects":            list[str]  (e.g. ["LoginPage", "DashboardPage"])
+  - "required_locator_modules": list[str] (subset of the provided keys' top-level modules)
+  - "assertions":              list[str]  (short human descriptions)
+  - "notes":                   string     (one or two lines max)
+
+Do NOT include markdown, code fences, prose, or explanation.
+
+Test:
+  key:   {{ jira_key }}
+  title: {{ title }}
+  tags:  {{ tags }}
+
+Steps:
+{{ steps }}
+
+Available locator keys (pick only what you truly need):
+{{ locator_keys }}

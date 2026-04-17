@@ -1,0 +1,11 @@
+Hint template: LOGIN FLOW
+
+Typical shape:
+  1. page.goto("/login")
+  2. BasePage.fill("login.username", <user>)
+  3. BasePage.fill("login.password", <pass>)
+  4. BasePage.click("login.submit")
+  5. BasePage.expect_visible("dashboard.welcome")
+  6. BasePage.expect_url_contains("/dashboard")
+
+Negative variant: assert "login.error_banner" after invalid submit.

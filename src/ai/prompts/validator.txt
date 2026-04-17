@@ -1,0 +1,12 @@
+You are the VALIDATOR stage. Review the Python test below and list issues
+as bullet points. Focus on:
+  * missing or weak assertions
+  * duplicated steps
+  * raw selectors (should use BasePage + registry)
+  * unused imports
+  * flakiness anti-patterns (e.g. `time.sleep`)
+
+If there are no issues, return exactly: OK
+
+Code:
+{{ code }}

@@ -1,0 +1,31 @@
+# ---- Core automation ----
+playwright==1.48.0
+pytest==8.3.3
+pytest-playwright==0.5.2
+
+# ---- Reporting ----
+allure-pytest==2.13.5
+
+# ---- HTTP / JIRA ----
+requests==2.32.3
+
+# ---- Config / env ----
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# ---- CLI / UX ----
+typer==0.12.5
+rich==13.9.2
+
+# ---- Logging ----
+loguru==0.7.2
+
+# ---- Templating ----
+Jinja2==3.1.4
+
+# ---- AI SDKs (optional, provider-dependent) ----
+anthropic==0.39.0
+
+# ---- Developer ergonomics ----
+python-slugify==8.0.4
